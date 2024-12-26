@@ -1,11 +1,17 @@
-import { Image, StyleSheet, Text, TouchableOpacity, View } from "react-native";
+import { useNavigation, useRoute } from "@react-navigation/native";
 import React, { useContext, useState } from "react";
+import {
+  Image,
+  ScrollView,
+  StyleSheet,
+  Text,
+  TouchableOpacity,
+  View,
+} from "react-native";
 import LinearGradient from "react-native-linear-gradient";
 import Header from "../components/Header";
-import { fonts } from "../utils/fonts";
-import { useNavigation, useRoute } from "@react-navigation/native";
-import { addToCart } from "../utils/helper";
 import { CartContext } from "../context/CartContext";
+import { fonts } from "../utils/fonts";
 
 const colorsArray = [
   "#91A1B0",
@@ -30,17 +36,19 @@ const ProductDetailsScreen = () => {
     product.color = selectedColor;
     product.size = selectedSize;
     addToCartItem(product);
-    navigation.navigate("CART")
+    navigation.navigate("CART");
   };
   return (
     <LinearGradient colors={["#FDF0F3", "#FFFBFC"]} style={styles.container}>
       <View style={styles.header}>
         <Header />
       </View>
-      <View style={styles.imageContainer}>
-        <Image source={{ uri: product.image }} style={styles.coverImage} />
-      </View>
-      <View style={styles.contentContainer}>
+
+      {/* Wrap the content in ScrollView */}
+      <ScrollView contentContainerStyle={styles.contentContainer}>
+        <View style={styles.imageContainer}>
+          <Image source={{ uri: product.image }} style={styles.coverImage} />
+        </View>
         <View style={styles.textContainer}>
           <Text style={styles.fontText}>{product.title}</Text>
           <Text style={styles.fontText}>${product.price}</Text>
@@ -101,7 +109,6 @@ const ProductDetailsScreen = () => {
             </Text>
           </TouchableOpacity>
         </View>
-        {/* color container */}
         <View style={styles.colorContainer}>
           {colorsArray.map((color, index) => {
             return (
@@ -128,12 +135,12 @@ const ProductDetailsScreen = () => {
           })}
         </View>
         {/* cart button */}
-        <View>
+        <View style={styles.buttonContainer}>
           <TouchableOpacity style={styles.button} onPress={handleAddToCart}>
             <Text style={styles.buttonText}>Add to Cart</Text>
           </TouchableOpacity>
         </View>
-      </View>
+      </ScrollView>
     </LinearGradient>
   );
 };
@@ -157,6 +164,7 @@ const styles = StyleSheet.create({
   },
   contentContainer: {
     padding: 20,
+    paddingBottom: 100, // Adds space at the bottom for the button
   },
   textContainer: {
     flexDirection: "row",
@@ -166,7 +174,6 @@ const styles = StyleSheet.create({
     fontSize: 20,
     fontFamily: fonts.regular,
     fontWeight: "700",
-    color: "#444444",
     color: "#444444",
   },
   sizeText: {
@@ -207,13 +214,15 @@ const styles = StyleSheet.create({
     flex: 1,
     borderRadius: 18,
   },
+  buttonContainer: {
+    marginTop: 20,
+  },
   button: {
     backgroundColor: "#E96E6E",
     height: 62,
     alignItems: "center",
     justifyContent: "center",
     borderRadius: 20,
-    marginTop: 20,
   },
   buttonText: {
     fontSize: 24,
