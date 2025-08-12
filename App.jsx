@@ -4,14 +4,26 @@ import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import React, { useContext } from "react";
 import { Image, Text, View } from "react-native";
 import { CartContext, CartProvider } from "./src/context/CartContext";
-import AccountScreen from "./src/screen/AccountScreen";
 import AdminScreen from "./src/screen/admin/AdminScreen";
-import EmployeesScreen from "./src/screen/admin/EmployeeScreen";
+import EditEmployeeScreen from "./src/screen/admin/employee/EditEmployeeScreen";
+import EmployeeAddScreen from "./src/screen/admin/employee/EmployeeAddScreen";
+import EmployeeDetailsScreen from "./src/screen/admin/employee/EmployeeDetailsScreen";
+import EmployeesScreen from "./src/screen/admin/employee/EmployeeScreen";
+import OrderDetailsScreen from "./src/screen/admin/orders/OrdersDetailsScreen";
+import OrdersScreen from "./src/screen/admin/orders/OrdersScreen";
+import ProductAddScreen from "./src/screen/admin/products/ProductAddScreen";
+import ProductEditScreen from "./src/screen/admin/products/ProductEditScreen";
+import ProductsScreen from "./src/screen/admin/products/ProductsScreen";
+import EditStoreScreen from "./src/screen/admin/store/EditStoreScreen";
+import StoreAddScreen from "./src/screen/admin/store/StoreAddScreen";
+import StoreDetailsScreen from "./src/screen/admin/store/StoreDetailsScreen";
+import StoreScreen from "./src/screen/admin/store/StoreScreen";
+import AccountScreen from "./src/screen/AuthenticationScreen";
 import CartScreen from "./src/screen/CartScreen";
 import HomeScreen from "./src/screen/HomeScreen";
 import ProductDetailsScreen from "./src/screen/ProductDetailsScreen";
 import ReorderScreen from "./src/screen/ReorderScreen";
-
+import UserRegistrationScreen from "./src/screen/UserRegistrationScreen";
 const Tab = createBottomTabNavigator();
 const Stack = createNativeStackNavigator();
 const MyHomeStack = () => {
@@ -167,7 +179,7 @@ const HomeTabs = () => {
         }}
       />
       <Tab.Screen
-        name="ACCOUNT"
+        name="UserAccountScreen"
         component={AccountScreen}
         options={{
           tabBarIcon: ({ focused, size }) => {
@@ -205,12 +217,86 @@ const App = () => {
     <NavigationContainer>
       <CartProvider>
         <Stack.Navigator>
-          <Stack.Screen name="Home" component={HomeTabs} />
-          <Stack.Screen name="Admin" component={AdminScreen} />
+          <Stack.Screen
+            name="Home"
+            component={HomeTabs}
+            options={{ title: "Главная" }}
+          />
+          <Stack.Screen
+            name="AdminScreen"
+            component={AdminScreen}
+            options={{ title: "Управление" }}
+          />
           <Stack.Screen
             name="EMPLOYEES"
             component={EmployeesScreen}
             options={{ title: "Сотрудники" }}
+          />
+          <Stack.Screen
+            name="EmployeeDetailsScreen"
+            component={EmployeeDetailsScreen}
+            options={{ title: "Информация о сотруднике" }}
+          />
+          <Stack.Screen
+            name="EmployeeAddScreen"
+            component={EmployeeAddScreen}
+            options={{ title: "Информация о сотруднике" }}
+          />
+          <Stack.Screen
+            name="EditEmployeeScreen"
+            component={EditEmployeeScreen}
+            options={{ title: "Изменение Сотрудника" }}
+          />
+          <Stack.Screen
+            name="EditStoreScreen"
+            component={EditStoreScreen}
+            options={{ title: "Изменение Магазина" }}
+          />
+          <Stack.Screen
+            name="StoreDetailsScreen"
+            component={StoreDetailsScreen}
+            options={{ title: "Детали Магазина" }}
+          />
+          <Stack.Screen
+            name="StoreScreen"
+            component={StoreScreen}
+            options={{ title: "Магазины" }}
+          />
+          <Stack.Screen
+            name="StoreAddScreen"
+            component={StoreAddScreen}
+            options={{ title: "Магазины" }}
+          />
+
+          <Stack.Screen
+            name="ProductsScreen"
+            component={ProductsScreen}
+            options={{ title: "Товары" }}
+          />
+          <Stack.Screen
+            name="ProductEditScreen"
+            component={ProductEditScreen}
+            options={{ title: "Товар" }}
+          />
+          <Stack.Screen
+            name="ProductAddScreen"
+            component={ProductAddScreen}
+            options={{ title: "Товар" }}
+          />
+          <Stack.Screen
+            name="OrdersScreen"
+            component={OrdersScreen}
+            options={{ title: "Заказы" }}
+          />
+          <Stack.Screen
+            name="OrdersDetailsScreen"
+            component={OrderDetailsScreen}
+            options={{ title: "Заказ" }}
+          />
+          <Stack.Screen
+            name="UserRegistrationScreen"
+            component={UserRegistrationScreen}
+            options={{ title: "Заказ" }}
           />
         </Stack.Navigator>
       </CartProvider>

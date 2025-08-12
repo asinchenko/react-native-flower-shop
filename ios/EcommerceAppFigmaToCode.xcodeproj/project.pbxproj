@@ -30,6 +30,22 @@
 		00E356EE1AD99517003FC87E /* EcommerceAppFigmaToCodeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = EcommerceAppFigmaToCodeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		00E356F11AD99517003FC87E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		00E356F21AD99517003FC87E /* EcommerceAppFigmaToCodeTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = EcommerceAppFigmaToCodeTests.m; sourceTree = "<group>"; };
+		11E5FDAA2D2A8F3700F768BD /* AntDesign.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = AntDesign.ttf; sourceTree = "<group>"; };
+		11E5FDAB2D2A8F3700F768BD /* Entypo.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Entypo.ttf; sourceTree = "<group>"; };
+		11E5FDAC2D2A8F3700F768BD /* EvilIcons.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = EvilIcons.ttf; sourceTree = "<group>"; };
+		11E5FDAD2D2A8F3700F768BD /* Feather.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Feather.ttf; sourceTree = "<group>"; };
+		11E5FDAE2D2A8F3700F768BD /* FontAwesome.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = FontAwesome.ttf; sourceTree = "<group>"; };
+		11E5FDB22D2A8F3700F768BD /* FontAwesome6_Brands.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = FontAwesome6_Brands.ttf; sourceTree = "<group>"; };
+		11E5FDB32D2A8F3700F768BD /* FontAwesome6_Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = FontAwesome6_Regular.ttf; sourceTree = "<group>"; };
+		11E5FDB42D2A8F3700F768BD /* FontAwesome6_Solid.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = FontAwesome6_Solid.ttf; sourceTree = "<group>"; };
+		11E5FDB52D2A8F3700F768BD /* Fontisto.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Fontisto.ttf; sourceTree = "<group>"; };
+		11E5FDB62D2A8F3700F768BD /* Foundation.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Foundation.ttf; sourceTree = "<group>"; };
+		11E5FDB72D2A8F3700F768BD /* Ionicons.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Ionicons.ttf; sourceTree = "<group>"; };
+		11E5FDB82D2A8F3700F768BD /* MaterialCommunityIcons.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = MaterialCommunityIcons.ttf; sourceTree = "<group>"; };
+		11E5FDB92D2A8F3700F768BD /* MaterialIcons.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = MaterialIcons.ttf; sourceTree = "<group>"; };
+		11E5FDBA2D2A8F3700F768BD /* Octicons.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Octicons.ttf; sourceTree = "<group>"; };
+		11E5FDBB2D2A8F3700F768BD /* SimpleLineIcons.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = SimpleLineIcons.ttf; sourceTree = "<group>"; };
+		11E5FDBC2D2A8F3700F768BD /* Zocial.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Zocial.ttf; sourceTree = "<group>"; };
 		13B07F961A680F5B00A75B9A /* EcommerceAppFigmaToCode.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = EcommerceAppFigmaToCode.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FAF1A68108700A75B9A /* AppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = AppDelegate.h; path = EcommerceAppFigmaToCode/AppDelegate.h; sourceTree = "<group>"; };
 		13B07FB01A68108700A75B9A /* AppDelegate.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; name = AppDelegate.mm; path = EcommerceAppFigmaToCode/AppDelegate.mm; sourceTree = "<group>"; };
@@ -83,6 +99,29 @@
 			name = "Supporting Files";
 			sourceTree = "<group>";
 		};
+		11E5FDBD2D2A8F3700F768BD /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				11E5FDAA2D2A8F3700F768BD /* AntDesign.ttf */,
+				11E5FDAB2D2A8F3700F768BD /* Entypo.ttf */,
+				11E5FDAC2D2A8F3700F768BD /* EvilIcons.ttf */,
+				11E5FDAD2D2A8F3700F768BD /* Feather.ttf */,
+				11E5FDAE2D2A8F3700F768BD /* FontAwesome.ttf */,
+				11E5FDB22D2A8F3700F768BD /* FontAwesome6_Brands.ttf */,
+				11E5FDB32D2A8F3700F768BD /* FontAwesome6_Regular.ttf */,
+				11E5FDB42D2A8F3700F768BD /* FontAwesome6_Solid.ttf */,
+				11E5FDB52D2A8F3700F768BD /* Fontisto.ttf */,
+				11E5FDB62D2A8F3700F768BD /* Foundation.ttf */,
+				11E5FDB72D2A8F3700F768BD /* Ionicons.ttf */,
+				11E5FDB82D2A8F3700F768BD /* MaterialCommunityIcons.ttf */,
+				11E5FDB92D2A8F3700F768BD /* MaterialIcons.ttf */,
+				11E5FDBA2D2A8F3700F768BD /* Octicons.ttf */,
+				11E5FDBB2D2A8F3700F768BD /* SimpleLineIcons.ttf */,
+				11E5FDBC2D2A8F3700F768BD /* Zocial.ttf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
 		13B07FAE1A68108700A75B9A /* EcommerceAppFigmaToCode */ = {
 			isa = PBXGroup;
 			children = (
@@ -111,7 +150,6 @@
 			children = (
 			);
 			name = Resources;
-			path = "";
 			sourceTree = "<group>";
 		};
 		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
@@ -124,6 +162,7 @@
 		83CBB9F61A601CBA00E9B192 = {
 			isa = PBXGroup;
 			children = (
+				11E5FDBD2D2A8F3700F768BD /* Fonts */,
 				13B07FAE1A68108700A75B9A /* EcommerceAppFigmaToCode */,
 				832341AE1AAA6A7D00B99B32 /* Libraries */,
 				00E356EF1AD99517003FC87E /* EcommerceAppFigmaToCodeTests */,
@@ -186,8 +225,8 @@
 			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "EcommerceAppFigmaToCode" */;
 			buildPhases = (
 				C38B50BA6285516D6DCD4F65 /* [CP] Check Pods Manifest.lock */,
-				13B07F871A680F5B00A75B9A /* Sources */,
 				13B07F8C1A680F5B00A75B9A /* Frameworks */,
+				13B07F871A680F5B00A75B9A /* Sources */,
 				13B07F8E1A680F5B00A75B9A /* Resources */,
 				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
 				00EEFC60759A1932668264C0 /* [CP] Embed Pods Frameworks */,

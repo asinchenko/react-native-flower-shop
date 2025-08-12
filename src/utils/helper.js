@@ -6,7 +6,7 @@ export const addToCart = async (item) => {
 
   //   checking items exist in the cart or not
   const existingItemIndex = cartItems.findIndex(
-    (cartItem) => cartItem.id === item.id
+    (cartItem) => cartItem.product_id === item.product_id
   );
   if (existingItemIndex === -1) {
     cartItems.push(item);
@@ -14,11 +14,11 @@ export const addToCart = async (item) => {
   }
 };
 
-const deleteItem = async (id) => {
+const deleteItem = async (product_id) => {
   let cartItems = await AsyncStorage.getItem("cart");
   cartItems = cartItems ? JSON.parse(cartItems) : null;
   if (cartItems) {
-    cartItems = cartItems.filter((item) => item.id !== id);
+    cartItems = cartItems.filter((item) => item.product_id !== product_id);
     AsyncStorage.setItem("cart", JSON.stringify(cartItems));
   }
 };

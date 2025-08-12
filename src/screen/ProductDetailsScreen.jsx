@@ -14,12 +14,12 @@ import { CartContext } from "../context/CartContext";
 import { fonts } from "../utils/fonts";
 
 const colorsArray = [
-  "#91A1B0",
-  "#B11D1D",
-  "#1F44A3",
-  "#9F632A",
-  "#1D752B",
-  "#000000",
+  "#F8C8DA",
+  "#FDF7C3",
+  "#D4EEDC",
+  "#CDE7F0",
+  "#E6D0F2",
+  "#FBE4CF",
 ];
 
 const ProductDetailsScreen = () => {
@@ -34,7 +34,7 @@ const ProductDetailsScreen = () => {
 
   const handleAddToCart = () => {
     product.color = selectedColor;
-    product.size = selectedSize;
+    // product.size = selectedSize;
     addToCartItem(product);
     navigation.navigate("CART");
   };
@@ -51,11 +51,11 @@ const ProductDetailsScreen = () => {
         </View>
         <View style={styles.textContainer}>
           <Text style={styles.fontText}>{product.title}</Text>
-          <Text style={styles.fontText}>${product.price}</Text>
+          <Text style={styles.fontText}>{product.price} ₽</Text>
         </View>
-        <Text style={[styles.fontText, styles.sizeText]}>Size</Text>
+        <Text style={[styles.fontText, styles.sizeText]}>Акцентный цвет</Text>
         {/* size container */}
-        <View style={styles.sizeContainer}>
+        {/* <View style={styles.sizeContainer}>
           <TouchableOpacity
             style={styles.sizeValueContainer}
             onPress={() => setSelectedSize("S")}
@@ -108,7 +108,7 @@ const ProductDetailsScreen = () => {
               XL
             </Text>
           </TouchableOpacity>
-        </View>
+        </View> */}
         <View style={styles.colorContainer}>
           {colorsArray.map((color, index) => {
             return (
@@ -167,6 +167,7 @@ const styles = StyleSheet.create({
     paddingBottom: 100, // Adds space at the bottom for the button
   },
   textContainer: {
+    paddingTop: 10,
     flexDirection: "row",
     justifyContent: "space-between",
   },
@@ -178,8 +179,10 @@ const styles = StyleSheet.create({
   },
   sizeText: {
     marginTop: 20,
+    marginBottom: 10,
   },
   sizeContainer: {
+    paddingTop: 10,
     flexDirection: "row",
     marginTop: 5,
     marginBottom: 5,
@@ -194,6 +197,7 @@ const styles = StyleSheet.create({
     marginHorizontal: 5,
   },
   sizeValueText: {
+    paddingBot: 10,
     fontSize: 18,
     fontFamily: fonts.regular,
     fontWeight: "700",

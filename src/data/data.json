@@ -1,124 +1,85 @@
 {
-    "products": [
-        {
-            "id": 1,
-            "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567613/cwlk21f74nd9iamrlzkh.png",
-            "title": "Jacket",
-            "price": 49.99
-        },
-        {
-            "id": 2,
-            "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567612/qichw3wrcioebkvzudib.png",
-            "title": "Jeans",
-            "price": 39.99
-        },
-        {
-            "id": 3,
-            "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567612/vy2q98s8ucsywwxjx2cf.png",
-            "title": "Acrylic Sweater",
-            "price": 29.99
-        },
-        {
-            "id": 4,
-            "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567612/smf81ubnfjennk9qbjm4.png",
-            "title": "Winter Coat",
-            "price": 99.99
-        },
-        {
-            "id": 5,
-            "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567612/cvafl35dv9wzisdsgtd6.png",
-            "title": "Winter Shirts",
-            "price": 59.99
-        },
-        {
-            "id": 6,
-            "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567613/cwlk21f74nd9iamrlzkh.png",
-            "title": "Shirts With Jacket",
-            "price": 149.99
-        },
-        {
-            "id": 7,
-            "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567613/cwlk21f74nd9iamrlzkh.png",
-            "title": "Leather Jacket",
-            "price": 79.99
-        },
-        {
-            "id": 8,
-            "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567612/qichw3wrcioebkvzudib.png",
-            "title": "Blue Jeans",
-            "price": 49.99
-        },
-        {
-            "id": 9,
-            "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567612/vy2q98s8ucsywwxjx2cf.png",
-            "title": "Wool Sweater",
-            "price": 39.99
-        },
-        {
-            "id": 10,
-            "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567612/smf81ubnfjennk9qbjm4.png",
-            "title": "Parka",
-            "price": 129.99
-        },
-        {
-            "id": 11,
-            "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567612/cvafl35dv9wzisdsgtd6.png",
-            "title": "Sweatshirt",
-            "price": 19.99
-        },
-        {
-            "id": 12,
-            "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567613/cwlk21f74nd9iamrlzkh.png",
-            "title": "Denim Jacket",
-            "price": 69.99
-        },
-        {
-            "id": 13,
-            "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567613/cwlk21f74nd9iamrlzkh.png",
-            "title": "Hoodie",
-            "price": 29.99
-        },
-        {
-            "id": 14,
-            "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567612/qichw3wrcioebkvzudib.png",
-            "title": "Black Jeans",
-            "price": 59.99
-        },
-        {
-            "id": 15,
-            "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567612/vy2q98s8ucsywwxjx2cf.png",
-            "title": "Cable-Knit Sweater",
-            "price": 49.99
-        },
-        {
-            "id": 16,
-            "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567612/smf81ubnfjennk9qbjm4.png",
-            "title": "Peacoat",
-            "price": 89.99
-        },
-        {
-            "id": 17,
-            "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567612/cvafl35dv9wzisdsgtd6.png",
-            "title": "Flannel Shirt",
-            "price": 34.99
-        },
-        {
-            "id": 18,
-            "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567613/cwlk21f74nd9iamrlzkh.png",
-            "title": "Windbreaker",
-            "price": 59.99
-        },
-        {
-            "id": 19,
-            "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567613/cwlk21f74nd9iamrlzkh.png",
-            "title": "Puffer Jacket",
-            "price": 119.99
-        },
-        {
-            "id": 20,
-            "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567612/qichw3wrcioebkvzudib.png",
-            "title": "Ripped Jeans",
-            "price": 69.99
-        }
-    ]
+  "products": [
+    {
+      "id": 1,
+      "image": "https://cvetland.kz/wp-content/uploads/2023/04/a1d1ad5a-f0b9-4072-bfd3-1eb6e9b8c3b2-1.jpeg",
+      "title": "101 роза Mix",
+      "price": 15000,
+      "store": "Магазин 1",
+      "supplyDate": "22-12-2024",
+      "name": "Магазин"
+    },
+    {
+      "id": 2,
+      "image": "https://cvetaevatomsk.ru/uploads/goods/2021-11/1636032945_img_5057.jpg",
+      "title": "Нежный Букет",
+      "price": 4500,
+      "store": "Магазин 1",
+      "supplyDate": "27-12-2024"
+    },
+    {
+      "id": 3,
+      "image": "https://funflowers.lv/image/cache/catalog/new_2022/photo_2022-01-05_18.04.22-900x1100.webp",
+      "title": "Пионы. 27 шт.",
+      "price": 9700,
+      "store": "Магазин 2",
+      "supplyDate": "29-12-2024"
+    },
+    {
+      "id": 4,
+      "image": "https://cvetland.kz/wp-content/uploads/2024/06/1686045827_funnyart-club-p-shikarnii-buket-iz-pionov-prazdnik-1.jpg",
+      "title": "Розовые Пионы. Корзина",
+      "price": 7400,
+      "store": "Магазин 3",
+      "supplyDate": "30-12-2024"
+    },
+    {
+      "id": 5,
+      "image": "https://cvetland.kz/wp-content/uploads/2024/06/5741d4caef008c09cfc539c9ec3ea8f5.jpeg",
+      "title": "Пионы. Микс. 11шт.",
+      "price": 5500,
+      "store": "Магазин 3",
+      "supplyDate": "31-12-2024"
+    },
+    {
+      "id": 6,
+      "image": "https://cvetland.kz/wp-content/uploads/2024/06/1596383462_51-p-buketi-iz-pionov-i-gortenzii-instagram-65.jpg",
+      "title": "Весенний букет",
+      "price": 11500,
+      "store": "Магазин 1",
+      "supplyDate": "27-12-2024"
+    },
+    {
+      "id": 7,
+      "image": "https://cvetland.kz/wp-content/uploads/2024/06/whatsapp-image-2024-06-03-at-16.11.11-2.jpeg",
+      "title": "Пионы. 13 шт.",
+      "price": 6800,
+      "store": "Магазин 2",
+      "supplyDate": "25-12-2024"
+    },
+    {
+      "id": 8,
+      "image": "https://cvetland.kz/wp-content/uploads/2024/04/whatsapp-image-2024-04-25-at-16.25.04.jpeg",
+      "title": "Букет из Сирени",
+      "price": 7700,
+      "store": "Магазин 3",
+      "supplyDate": "24-12-2024"
+    },
+    {
+      "id": 9,
+      "image": "https://cvetland.kz/wp-content/uploads/2024/02/whatsapp-image-2024-02-29-at-09.41.55.jpeg",
+      "title": "101 Лилия Mix",
+      "price": 13000,
+      "store": "Магазин 1",
+      "supplyDate": "21-12-2024"
+    },
+    {
+      "id": 10,
+      "image": "https://cvetland.kz/wp-content/uploads/2024/02/whatsapp-image-2024-02-20-at-15.47.55.jpeg",
+      "title": "Букет Весна",
+      "price": 17000,
+      "store": "Магазин 2",
+      "supplyDate": "27-12-2024"
+    }
+  ]
 }

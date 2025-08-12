@@ -23,7 +23,7 @@ DerivedData
 ios/.xcode.env.local
 
 # Android/IntelliJ
-#
+android
 build/
 .idea
 .gradle
@@ -54,7 +54,7 @@ yarn-error.log
 
 # Bundle artifact
 *.jsbundle
-
+.bundle
 # Ruby / CocoaPods
 /ios/Pods/
 /vendor/bundle/
@@ -64,3 +64,5 @@ yarn-error.log
 
 # testing
 /coverage
+
+__tests__

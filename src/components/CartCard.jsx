@@ -1,5 +1,5 @@
-import { Image, StyleSheet, Text, TouchableOpacity, View } from "react-native";
 import React from "react";
+import { Image, StyleSheet, Text, TouchableOpacity, View } from "react-native";
 import { fonts } from "../utils/fonts";
 
 const CartCard = ({ item, handleDelete }) => {
@@ -10,7 +10,7 @@ const CartCard = ({ item, handleDelete }) => {
       <Image source={{ uri: item.image }} style={styles.image} />
       <View style={styles.content}>
         <Text style={styles.title}>{item.title}</Text>
-        <Text style={styles.price}>${item.price}</Text>
+        <Text style={styles.price}>{item.price}</Text>
         <View style={styles.textCircleContainer}>
           <View
             style={[styles.circle, { backgroundColor: item?.color || "red" }]}
@@ -20,7 +20,7 @@ const CartCard = ({ item, handleDelete }) => {
           </View>
         </View>
       </View>
-      <TouchableOpacity onPress={() => handleDelete(item.id)}>
+      <TouchableOpacity onPress={() => handleDelete(item.product_id)}>
         <Image
           source={require("../assets/deleteIcon.png")}
           style={styles.deleteIcon}
